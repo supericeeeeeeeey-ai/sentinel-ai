@@ -1,0 +1,115 @@
+{
+  "categories": ["账户安全", "密码管理", "网络使用", "隐私保护", "风险认知"],
+  "questions": [
+    {
+      "id": "account_mfa",
+      "category": "账户安全",
+      "text": "我为邮箱、支付和主要社交账号开启多因素认证的情况是：",
+      "options": [
+        {"id": "a", "label": "已使用认证器 App 或硬件密钥保护主要账号", "score": 4},
+        {"id": "b", "label": "部分账号开启了短信验证码", "score": 2},
+        {"id": "c", "label": "没有开启，但密码很复杂", "score": 1},
+        {"id": "d", "label": "没有开启，也不清楚如何开启", "score": 0}
+      ]
+    },
+    {
+      "id": "account_incident",
+      "category": "账户安全",
+      "text": "如果收到异地登录提醒，我通常会：",
+      "options": [
+        {"id": "a", "label": "立即改密、退出其他设备并检查绑定信息", "score": 4},
+        {"id": "b", "label": "先改密码，其他以后再说", "score": 2},
+        {"id": "c", "label": "觉得可能是误报，暂时不管", "score": 0},
+        {"id": "d", "label": "不知道怎么检查", "score": 1}
+      ]
+    },
+    {
+      "id": "password_reuse",
+      "category": "密码管理",
+      "text": "我的重要账号密码使用情况是：",
+      "options": [
+        {"id": "a", "label": "每个重要账号都不同，并使用密码管理器", "score": 4},
+        {"id": "b", "label": "大部分不同，少数网站有重复", "score": 2},
+        {"id": "c", "label": "常用几个固定密码轮换", "score": 1},
+        {"id": "d", "label": "多个平台使用同一个密码", "score": 0}
+      ]
+    },
+    {
+      "id": "password_storage",
+      "category": "密码管理",
+      "text": "我保存密码的方式更接近：",
+      "options": [
+        {"id": "a", "label": "使用可信密码管理器或系统钥匙串", "score": 4},
+        {"id": "b", "label": "记在脑子里，偶尔需要找回", "score": 2},
+        {"id": "c", "label": "写在纸质本子上并妥善保管", "score": 1},
+        {"id": "d", "label": "存在聊天记录、便签或明文表格里", "score": 0}
+      ]
+    },
+    {
+      "id": "network_wifi",
+      "category": "网络使用",
+      "text": "在商场、车站等场所连接公共 Wi-Fi 时，我会：",
+      "options": [
+        {"id": "a", "label": "尽量避免登录敏感账号，必要时用手机流量", "score": 4},
+        {"id": "b", "label": "只浏览普通网页，不进行支付", "score": 2},
+        {"id": "c", "label": "照常登录邮箱和支付工具", "score": 0},
+        {"id": "d", "label": "没有特别注意过", "score": 1}
+      ]
+    },
+    {
+      "id": "network_links",
+      "category": "网络使用",
+      "text": "收到陌生链接时，我通常会：",
+      "options": [
+        {"id": "a", "label": "先看域名，再通过官方入口手动访问", "score": 4},
+        {"id": "b", "label": "确认对方身份后再点", "score": 2},
+        {"id": "c", "label": "好奇就直接点开看看", "score": 0},
+        {"id": "d", "label": "看链接长短决定", "score": 1}
+      ]
+    },
+    {
+      "id": "privacy_permissions",
+      "category": "隐私保护",
+      "text": "安装新 App 时，我对通讯录、定位、相册等权限的处理是：",
+      "options": [
+        {"id": "a", "label": "只授予与功能直接相关的权限", "score": 4},
+        {"id": "b", "label": "通常会拒绝明显不相关的权限", "score": 2},
+        {"id": "c", "label": "为了省事全部允许", "score": 0},
+        {"id": "d", "label": "没有关注过权限设置", "score": 1}
+      ]
+    },
+    {
+      "id": "privacy_sharing",
+      "category": "隐私保护",
+      "text": "在社交平台发布照片和行程时，我会：",
+      "options": [
+        {"id": "a", "label": "控制可见范围，避免暴露住址、学校和实时行程", "score": 4},
+        {"id": "b", "label": "偶尔会延迟发布，但不检查背景信息", "score": 2},
+        {"id": "c", "label": "习惯实时分享定位和日常", "score": 0},
+        {"id": "d", "label": "没有考虑过这些信息会被如何组合", "score": 1}
+      ]
+    },
+    {
+      "id": "awareness_transfer",
+      "category": "风险认知",
+      "text": "如果“客服”要求我把钱转入安全账户，我会：",
+      "options": [
+        {"id": "a", "label": "立即拒绝，并通过官方渠道独立核实", "score": 4},
+        {"id": "b", "label": "先挂断，再找官方客服确认", "score": 2},
+        {"id": "c", "label": "对方能说出订单信息，就照做", "score": 0},
+        {"id": "d", "label": "不确定，可能会先转一小笔试试", "score": 1}
+      ]
+    },
+    {
+      "id": "awareness_incident",
+      "category": "风险认知",
+      "text": "如果发现自己可能被骗，我会优先：",
+      "options": [
+        {"id": "a", "label": "停止转账、保留证据、联系银行并报警", "score": 4},
+        {"id": "b", "label": "先联系银行，再考虑是否报警", "score": 2},
+        {"id": "c", "label": "继续和对方沟通，希望把钱要回来", "score": 0},
+        {"id": "d", "label": "觉得丢人，不想告诉任何人", "score": 1}
+      ]
+    }
+  ]
+}

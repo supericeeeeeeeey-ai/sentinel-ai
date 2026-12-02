@@ -1,0 +1,14 @@
+services:
+  sentinel:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8000:8000"
+    environment:
+      SENTINEL_ENVIRONMENT: production
+      SENTINEL_DATABASE_URL: sqlite:////data/sentinel.db
+      SENTINEL_ENABLE_DNS_CHECK: "true"
+    volumes:
+      - ./data:/data
+    restart: unless-stopped

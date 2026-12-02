@@ -1,0 +1,5 @@
+[project]
+name = "sentinel-ai"
+version = "0.1.0"
+description = "AI-powered personal digital security companion"
+requires-python = ">=3.11"

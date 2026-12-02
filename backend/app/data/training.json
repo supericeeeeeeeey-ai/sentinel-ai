@@ -1,0 +1,79 @@
+{
+  "cases": [
+    {
+      "id": "case_parcel",
+      "title": "快递理赔短信",
+      "category": "冒充客服",
+      "difficulty": "入门",
+      "scenario": "你收到短信：“您的快递丢失，可申请 200 元理赔，请点击链接填写银行卡号和短信验证码。”",
+      "question": "最安全的处理方式是什么？",
+      "options": [
+        {"id": "a", "label": "点击链接填写信息，尽快拿到理赔", "correct": false},
+        {"id": "b", "label": "通过快递公司官方 App 或官网查询物流，再联系官方客服", "correct": true},
+        {"id": "c", "label": "把验证码发给对方，但银行卡号先不填", "correct": false},
+        {"id": "d", "label": "回复短信询问对方工号", "correct": false}
+      ],
+      "explanation": "理赔不需要银行卡密码或短信验证码。链接可能是钓鱼页面，应通过官方渠道独立核实物流和客服身份。"
+    },
+    {
+      "id": "case_part_time",
+      "title": "刷单返利兼职",
+      "category": "刷单诈骗",
+      "difficulty": "入门",
+      "scenario": "群里有人发布兼职：给商品点赞即可返现，先做 10 元小单立返 15 元，后续大单需要先垫付。",
+      "question": "你应该怎么做？",
+      "options": [
+        {"id": "a", "label": "先做小单试试，能返现就继续", "correct": false},
+        {"id": "b", "label": "只做大单，收益更高", "correct": false},
+        {"id": "c", "label": "停止参与并举报，刷单返利本身违法且高概率是诈骗", "correct": true},
+        {"id": "d", "label": "把兼职推荐给同学一起做", "correct": false}
+      ],
+      "explanation": "刷单返利常以小额返现建立信任，再以连单、解冻费等理由诱导大额垫付。不要参与，也不要发展他人。"
+    },
+    {
+      "id": "case_teacher",
+      "title": "冒充老师收费",
+      "category": "冒充熟人",
+      "difficulty": "进阶",
+      "scenario": "班级群里有“老师”发消息，称要统一购买资料，要求家长私聊转账，并强调不要在群里讨论。",
+      "question": "最稳妥的核实方式是什么？",
+      "options": [
+        {"id": "a", "label": "直接按对方要求转账，金额不大", "correct": false},
+        {"id": "b", "label": "在群里问其他家长是否已交", "correct": false},
+        {"id": "c", "label": "通过学校官方通知、班主任原联系方式或当面核实", "correct": true},
+        {"id": "d", "label": "让对方发一张工作证照片", "correct": false}
+      ],
+      "explanation": "头像、昵称和工作证照片都可能伪造。涉及缴费时应通过学校官方渠道或原有联系方式独立核实。"
+    },
+    {
+      "id": "case_game_account",
+      "title": "低价游戏账号交易",
+      "category": "账号交易",
+      "difficulty": "进阶",
+      "scenario": "有人在游戏私聊中称可低价出售高等级账号，要求你先付定金，并引导到陌生平台“担保交易”。",
+      "question": "最合理的做法是？",
+      "options": [
+        {"id": "a", "label": "先付定金锁定账号", "correct": false},
+        {"id": "b", "label": "只使用游戏官方或信誉良好的正规交易平台，拒绝私下转账", "correct": true},
+        {"id": "c", "label": "让对方先给账号密码再付款", "correct": false},
+        {"id": "d", "label": "通过陌生平台交易，因为有“担保”", "correct": false}
+      ],
+      "explanation": "陌生平台可能是仿冒担保网站。账号交易应遵守游戏规则，并使用官方或正规平台，避免私下转账。"
+    },
+    {
+      "id": "case_investment",
+      "title": "投资导师带单",
+      "category": "投资诈骗",
+      "difficulty": "进阶",
+      "scenario": "网友把你拉进“投资内幕群”，导师展示高额收益截图，要求下载指定 App 充值，并承诺稳赚不赔。",
+      "question": "你应该怎么判断？",
+      "options": [
+        {"id": "a", "label": "先小额充值，验证能否提现", "correct": false},
+        {"id": "b", "label": "跟着导师操作，截图收益很真实", "correct": false},
+        {"id": "c", "label": "拒绝下载陌生 App，核实机构资质，高收益承诺通常是诈骗信号", "correct": true},
+        {"id": "d", "label": "拉更多朋友一起投资分摊风险", "correct": false}
+      ],
+      "explanation": "收益截图可以伪造，陌生 App 可能是资金盘。投资应通过持牌机构，任何“稳赚不赔”的承诺都不可信。"
+    }
+  ]
+}
